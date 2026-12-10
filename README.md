@@ -1,8 +1,8 @@
 # The Houseplant's Long Memory
 
-[![make.fun](https://img.shields.io/badge/make.fun-The%20Houseplant's%20Long%20Memory-blue)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
-[![Owner](https://img.shields.io/badge/owner-freehrdians--commits-green)](https://github.com/freehrdians-commits/houseplant-long-memory)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![make.fun · u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/freehrdians-commits/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/freehrdians-commits/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47)
 
 One line, the note a neglected houseplant leaves for the person who
 forgot to water it — polite on the surface, cutting underneath.
